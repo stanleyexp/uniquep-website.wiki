@@ -4,7 +4,7 @@
   - api 查詢uniqueness  point
   - api 建立uniqueness  point (上傳 `uniqueness point.csv`)
   - auth by GitHub organization to call api(建立uniqueness  point)
-
+  - psycopg2 (postgres driver)
 - 儲存trie結構 (postgres ltree)
   - test locally
   - [CockroachDB Free Tier](https://www.cockroachlabs.com) (it has NOT supported `ltree` yet 😞 )
