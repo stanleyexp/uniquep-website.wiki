@@ -1,1 +1,1 @@
- poetry add psycopg2
+poetry add psycopg2-binary
