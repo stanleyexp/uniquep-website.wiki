@@ -24,5 +24,7 @@
 
 ## enhancement
  - [django 多語系](https://github.com/twtrubiks/django-translation-tutorial)
- - Dockerization [ref](https://github.com/twtrubiks/docker-tutorial)
+ - Dockerization
+   - [docker-tutorial](https://github.com/twtrubiks/docker-tutorial)
+   - [How to initialize a Django project with Poetry and Docker.](https://medium.com/@samwelkanda/how-to-initialize-a-django-project-with-poetry-and-docker-ef4997006f2f)
   
