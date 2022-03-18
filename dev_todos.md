@@ -23,5 +23,6 @@
 --- 
 
 ## enhancement
+ - [django 多語系](https://github.com/twtrubiks/django-translation-tutorial)
  - Dockerization [ref](https://github.com/twtrubiks/docker-tutorial)
   
