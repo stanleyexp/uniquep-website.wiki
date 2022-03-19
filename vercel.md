@@ -1,6 +1,11 @@
 prepare requirements.txt \
 `poetry export -f requirements.txt > requirements.txt`
 
+
+Builder for Python WSGI applications on Vercel \
+[@jgtvares/py-vercel](https://github.com/jgtvares/py-vercel)
+
+
 vercel.json
 ```json
 {
@@ -21,5 +26,3 @@ vercel.json
     ]
 }
 ```
-Builder for Python WSGI applications on Vercel \
-[@jgtvares/py-vercel](https://github.com/jgtvares/py-vercel)
