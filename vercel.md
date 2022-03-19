@@ -21,5 +21,5 @@ vercel.json
     ]
 }
 ```
-
+Builder for Python WSGI applications on Vercel \
 [@jgtvares/py-vercel](https://github.com/jgtvares/py-vercel)
