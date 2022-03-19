@@ -21,3 +21,5 @@ vercel.json
     ]
 }
 ```
+
+[@jgtvares/py-vercel](https://github.com/jgtvares/py-vercel)
