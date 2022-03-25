@@ -15,6 +15,7 @@
     - Table [trie]
   - connection pool
   - materialized view
+  - partitioning
 
 - 部署到 Vercel
 - 流程
