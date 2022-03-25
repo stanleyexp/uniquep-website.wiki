@@ -8,10 +8,13 @@
 - 儲存trie結構 (postgres ltree)
   - test locally
   - [CockroachDB Free Tier](https://www.cockroachlabs.com) (it has NOT supported `ltree` yet 😞 )
-- db schema
-  - Table [uniqueness point] (columns as same as `uniqueness-point-ipa.csv`)
-    - "正體字", "拼音", "uniqueness point index", "uniqueness point alphabet"
-  - Table [trie]
+- db
+  - schema
+    - Table [uniqueness point] (columns as same as `uniqueness-point-ipa.csv`)
+      - "正體字", "拼音", "uniqueness point index", "uniqueness point alphabet"
+    - Table [trie]
+  - connection pool
+  - materialized view
 
 - 部署到 Vercel
 - 流程
