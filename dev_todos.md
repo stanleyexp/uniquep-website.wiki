@@ -28,7 +28,7 @@
 - Monitoring
   - [Checkly](https://vercel.com/integrations/checkly)
 
-- cdn
+- cdn [vercel cache](https://vercel.com/docs/concepts/edge-network/caching)
 
 --- 
 
