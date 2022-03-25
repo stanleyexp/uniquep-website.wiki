@@ -31,6 +31,7 @@
 --- 
 
 ## enhancement
+ - cdn
  - [django 多語系](https://github.com/twtrubiks/django-translation-tutorial)
  - [optimizing-postgres-trigram-search](https://alexklibisz.com/2022/02/18/optimizing-postgres-trigram-search.html)
  - Dockerization
