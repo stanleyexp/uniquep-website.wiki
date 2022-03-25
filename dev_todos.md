@@ -23,6 +23,9 @@
   - 查詢 uniqueness  point
     - 網站查詢 (後端到資料庫撈資料 using Postgres Full-text search + 分頁)
 
+- Monitoring
+  - Datadog/NewRelic (?
+
 --- 
 
 ## enhancement
