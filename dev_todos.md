@@ -14,7 +14,7 @@
       - "正體字", "拼音", "uniqueness point index", "uniqueness point alphabet"
     - Table [trie]
     - Table 加入其他語言的詞庫 (generalized) -> `辭庫名稱`, `語言(en, fr, zh)`
-  - connection pool
+  - [connection pool, pgBouncer](https://gist.github.com/dbist/6684cf222f685af67d1edabd701e0b3d)
   - materialized view
   - partitioning
 
