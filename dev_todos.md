@@ -13,6 +13,7 @@
     - Table [uniqueness point] (columns as same as `uniqueness-point-ipa.csv`)
       - "正體字", "拼音", "uniqueness point index", "uniqueness point alphabet"
     - Table [trie]
+    - Table 加入其他語言的詞庫 (generalized) -> `辭庫名稱`, `語言(en, fr, zh)`
   - connection pool
   - materialized view
   - partitioning
