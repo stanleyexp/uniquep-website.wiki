@@ -10,3 +10,6 @@ apply the migrations for app(s): admin, auth, contenttypes, sessions \
 
 ### paging
 https://realpython.com/django-pagination/
+
+### third party authentication
+[Flask Social Authentication - Github & Twitter (With Sample)](https://dev.to/sm0ke/flask-social-authentication-github-twitter-with-sample-gnc)
